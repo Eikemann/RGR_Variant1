@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Stroka.App/Stroka.App.csproj" />
+  <Project Path="Stroka.Core/Stroka.Core.csproj" />
+</Solution>
